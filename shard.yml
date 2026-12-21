@@ -1,0 +1,10 @@
+name: ara3592
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Drone & Aerial Photo Storage Estimator — estimates cards and backups for aerial frames: gigabytes, per-card load and archive total (ARA 3592, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3592:
+    main: src/main.cr
